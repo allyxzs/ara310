@@ -1,0 +1,2 @@
+# Garante que o GitHub conte o Go como linguagem do projeto.
+*.go linguist-detectable=true
